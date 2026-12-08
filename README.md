@@ -1,37 +1,36 @@
 # Charitha Pittala
 
-**AI Engineering · ML Systems · Backend Engineering · Edge AI**
+**AI Engineer · LLM Applications & RAG · Evaluation · Data Pipelines**
 
-I build practical software around AI-assisted workflows, document intelligence, backend systems, and computer vision. I’m interested in the engineering work that turns prototypes into dependable products: clear APIs, useful evaluation, reliable data flows, and measurable performance.
+I'm an AI Engineer at Second Nature. I build Python workflows that turn messy enterprise documents and data into reliable inputs for LLM applications: extraction and classification, RAG pipelines with embeddings and vector databases, and the data-quality checks around them. Before that, I spent two and a half years as a Machine Learning Engineer at Infosys, working on Kafka event pipelines and enterprise data processing.
 
-[Portfolio](https://charitha6969.github.io/charithapittala.github.io/) · [GitHub](https://github.com/CHARITHA6969) · [Email](mailto:charitha696969@gmail.com)
+What interests me most is the work that makes LLM applications trustworthy: answers grounded in sources, citations that can be checked, evaluation you can rerun, and failures you can trace back to a cause.
+
+[Portfolio](https://charitha6969.github.io/charithapittala.github.io/) · [LinkedIn](https://www.linkedin.com/in/charitha-p-2ab35119a) · [Email](mailto:charitha696969@gmail.com)
 
 ## Selected projects
 
-| Project | Focus | Status |
+| Project | What it does | Status |
 |---|---|---|
-| [**GradeFlow**](https://github.com/CHARITHA6969/gradeflow) | React + FastAPI assessment workflow with role-based access, assignment publishing, student submissions, and rubric validation ([architecture](https://github.com/CHARITHA6969/gradeflow/blob/main/docs/ARCHITECTURE.md)) | Active prototype |
-| [**Neurotrial**](https://github.com/CHARITHA6969/neurotrial) | Research-document ingestion, BM25-style retrieval, and source-label validation ([architecture](https://github.com/CHARITHA6969/neurotrial/blob/main/docs/architecture.md)) | Active prototype |
-| [**Edge AI Retail Case Study**](https://github.com/CHARITHA6969/CHARITHA6969/blob/main/projects/vision-based-retail-shrink-prevention.md) | Camera, RFID, and shelf-sensor event correlation; includes a runnable synthetic Python prototype and tests | Prototype + architecture concept |
-| [**Portfolio**](https://charitha6969.github.io/charithapittala.github.io/) | Project notes, technical focus, and selected engineering work | Published |
+| [**Neurotrial**](https://github.com/CHARITHA6969/neurotrial) | Source-grounded research assistant: document ingestion, BM25-style retrieval, answers from the Claude API through a server-side gateway, and rejection of citation labels that don't map to a retrieved source ([architecture](https://github.com/CHARITHA6969/neurotrial/blob/main/docs/architecture.md)) | Active prototype |
+| [**GradeFlow**](https://github.com/CHARITHA6969/gradeflow) | React + FastAPI assessment workflow with scrypt password hashing, role-based access, Alembic migrations, and deterministic rubric validation ([architecture](https://github.com/CHARITHA6969/gradeflow/blob/main/docs/ARCHITECTURE.md)) | Active prototype |
+| [**Retail event correlator**](https://github.com/CHARITHA6969/CHARITHA6969/blob/main/projects/vision-based-retail-shrink-prevention.md) | Side exploration: correlating synthetic camera, RFID, and shelf-sensor events, with a runnable Python prototype and unit tests | Prototype + design notes |
 
-[![GradeFlow CI](https://github.com/CHARITHA6969/gradeflow/actions/workflows/gradeflow-ci.yml/badge.svg)](https://github.com/CHARITHA6969/gradeflow/actions/workflows/gradeflow-ci.yml)
 [![Neurotrial CI](https://github.com/CHARITHA6969/neurotrial/actions/workflows/neurotrial-ci.yml/badge.svg)](https://github.com/CHARITHA6969/neurotrial/actions/workflows/neurotrial-ci.yml)
-[![Edge AI prototype tests](https://github.com/CHARITHA6969/CHARITHA6969/actions/workflows/project-tests.yml/badge.svg)](https://github.com/CHARITHA6969/CHARITHA6969/actions/workflows/project-tests.yml)
+[![GradeFlow CI](https://github.com/CHARITHA6969/gradeflow/actions/workflows/gradeflow-ci.yml/badge.svg)](https://github.com/CHARITHA6969/gradeflow/actions/workflows/gradeflow-ci.yml)
+[![Retail correlator tests](https://github.com/CHARITHA6969/CHARITHA6969/actions/workflows/project-tests.yml/badge.svg)](https://github.com/CHARITHA6969/CHARITHA6969/actions/workflows/project-tests.yml)
 
-The Edge AI case study includes a [synthetic event correlator](https://github.com/CHARITHA6969/CHARITHA6969/blob/main/projects/retail_event_correlator.py), [runnable demo](https://github.com/CHARITHA6969/CHARITHA6969/blob/main/projects/retail_event_demo.py), and [unit tests](https://github.com/CHARITHA6969/CHARITHA6969/blob/main/projects/tests/test_retail_event_correlator.py). Its GitHub Actions workflow runs the tests on project changes.
+## What I work with
 
-## Technical interests
+- **LLM applications:** Claude API integration, RAG, embeddings and vector databases, document extraction and classification, source attribution, RAG evaluation (faithfulness, answer relevancy, context precision and recall).
+- **Backend:** Python, FastAPI, SQLAlchemy, PostgreSQL, REST APIs, webhooks, authentication, asynchronous workflows.
+- **Data:** SQL, Pandas, dbt, Snowflake, Apache Kafka, ETL/ELT, data validation and root-cause analysis of failed runs.
+- **Delivery:** Docker, GitHub Actions, pytest, AWS (S3, Lambda, EC2, API Gateway).
 
-- **AI applications:** LLM integration, retrieval-augmented generation, document processing, source attribution, and evaluation.
-- **ML systems:** model serving, inference optimization, profiling, quantization, and deployment.
-- **Backend systems:** Python, FastAPI, REST APIs, SQLAlchemy, relational data, authentication, and asynchronous workflows.
-- **Edge AI:** computer vision, real-time inference, sensor fusion, and edge-to-cloud architectures.
+## How I work
 
-## Engineering principles
-
-I prefer small, testable increments; explicit trade-offs; secure handling of data and credentials; reproducible measurements; and documentation that makes a project understandable to another engineer.
+Small, testable increments; explicit trade-offs; credentials kept server-side; and documentation that lets another engineer clone a project and run it.
 
 ## Get in touch
 
-[Email](mailto:charitha696969@gmail.com) · [Portfolio](https://charitha6969.github.io/charithapittala.github.io/) · [GitHub](https://github.com/CHARITHA6969)
+[Email](mailto:charitha696969@gmail.com) · [LinkedIn](https://www.linkedin.com/in/charitha-p-2ab35119a) · [Portfolio](https://charitha6969.github.io/charithapittala.github.io/)
