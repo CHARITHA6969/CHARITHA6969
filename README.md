@@ -12,7 +12,7 @@ What interests me most is the work that makes LLM applications trustworthy: answ
 
 | Project | What it does | Status |
 |---|---|---|
-| [**Neurotrial**](https://github.com/CHARITHA6969/neurotrial) | Source-grounded research assistant: document ingestion, BM25-style retrieval, answers from the Claude API through a server-side gateway, and rejection of citation labels that don't map to a retrieved source ([architecture](https://github.com/CHARITHA6969/neurotrial/blob/main/docs/architecture.md)) | Active prototype |
+| [**Neurotrial**](https://github.com/CHARITHA6969/neurotrial) | Source-grounded research assistant: document ingestion, hybrid retrieval (BM25 fused with local embeddings), answers from the Claude API through a server-side gateway, and rejection of citation labels that don't map to a retrieved source. Ships with an [eval harness](https://github.com/CHARITHA6969/neurotrial/blob/main/backend/evals/README.md) gated in CI: it found BM25 missing paraphrased questions, and hybrid retrieval raised their recall from 0.60 to 1.00 | Active prototype |
 | [**GradeFlow**](https://github.com/CHARITHA6969/gradeflow) | React + FastAPI assessment workflow with scrypt password hashing, role-based access, Alembic migrations, and deterministic rubric validation ([architecture](https://github.com/CHARITHA6969/gradeflow/blob/main/docs/ARCHITECTURE.md)) | Active prototype |
 | [**Retail event correlator**](https://github.com/CHARITHA6969/CHARITHA6969/blob/main/projects/vision-based-retail-shrink-prevention.md) | Side exploration: correlating synthetic camera, RFID, and shelf-sensor events, with a runnable Python prototype and unit tests | Prototype + design notes |
 
